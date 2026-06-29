@@ -1,0 +1,5 @@
+# Alembic migration scripts go here.
+# Tables are auto-created by SQLAlchemy on startup (create_all).
+# Use alembic for schema migrations in production:
+#   alembic revision --autogenerate -m "description"
+#   alembic upgrade head

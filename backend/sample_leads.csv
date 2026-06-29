@@ -1,0 +1,13 @@
+first_name,last_name,email,phone,company,job_title,industry,location,company_size,budget
+Rahul,Sharma,rahul.sharma@techcorp.com,+91 98765 43210,TechCorp Ltd,VP Sales,FinTech,Mumbai,201-500,25000
+Priya,Menon,priya.menon@finserv.in,+91 87654 32109,FinServ India,CTO,Banking,Bangalore,51-200,50000
+Arjun,Kapoor,arjun@startupIO.com,+91 76543 21098,StartupIO,CEO,SaaS,Delhi,11-50,10000
+Sneha,Iyer,sneha.iyer@cloudsys.io,+91 65432 10987,CloudSystems,Head of Marketing,E-Commerce,Hyderabad,201-500,15000
+Vikram,Nair,vikram@datadriven.co,+91 54321 09876,DataDriven Co,Director of Analytics,InsurTech,Chennai,51-200,30000
+Ananya,Gupta,ananya.g@innovatetech.in,,InnovateTech,Product Manager,EdTech,Pune,11-50,
+Rohan,Reddy,rohan@scaleup.io,+91 43210 98765,ScaleUp.io,Business Development,Real Estate,Kolkata,1-10,8000
+Kavya,Pillai,kavya.p@growthlabs.com,+91 32109 87654,GrowthLabs,Founder,HealthTech,Mumbai,1-10,5000
+Suresh,Kumar,suresh@nextgen.tech,+91 21098 76543,NextGen Systems,CFO,Telecom,Bangalore,501+,100000
+Deepa,Joshi,deepa.joshi@primetech.in,,PrimeTech Solutions,Sales Manager,Retail,Delhi,201-500,20000
+Amit,Verma,amit@bluechip.in,+91 98123 45678,BlueChip Analytics,Head of Sales,FinTech,Mumbai,51-200,40000
+Pooja,Singh,pooja.singh@venturef.com,+91 87234 56789,VentureForge,CEO,SaaS,Hyderabad,1-10,12000
